@@ -1,0 +1,351 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #0a1f44, #1c3a7a);
+    transition: 0.4s;
+}
+
+.navbar .nav-link {
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #f7b733;
+}
+
+.navbar.scrolled {
+    background: rgba(10, 31, 68, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+/* Buttons inside navbar */
+.navbar .btn-outline-light {
+    border: 1.5px solid #fff;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar .btn-outline-light:hover {
+    background: #fff;
+    color: #0a1f44;
+}
+
+.navbar .btn-warning {
+    font-weight: 600;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.navbar .btn-warning:hover {
+    background-color: #f7b733;
+    color: #0a1f44;
+}
+
+/* Add smooth shadow effect on hover */
+.navbar .btn-outline-light:hover,
+.navbar .btn-warning:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Dark Register button */
+.navbar .btn-dark {
+    background-color: #f1c40f;
+    /* golden-like dark for professional look */
+    color: #000;
+    /* black text */
+    font-weight: 600;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.navbar .btn-dark:hover {
+    background-color: #d4ac0d;
+    /* slightly darker on hover */
+    color: #000;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 100vh;
+    background: linear-gradient(135deg, #0d6efd, #0a58ca);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 31, 68, 0.6);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    animation: fadeInUp 1s ease forwards;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+}
+
+.hero-content a {
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-content a:hover {
+    background: #f7b733;
+    color: #0a1f44;
+}
+
+/* Carousel */
+.property-carousel {
+    display: flex;
+    overflow: hidden;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 50px;
+    position: relative;
+}
+
+.property-slide {
+    min-width: 300px;
+    transition: transform 0.5s ease;
+}
+
+.property-card {
+    background: linear-gradient(135deg, #ffffff, #f0f0f0);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.property-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+.card-header {
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.card-body p {
+    margin: 0;
+    color: #555;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .property-carousel {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .property-slide {
+        width: 90%;
+    }
+}
+
+
+
+/* Animations */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0a1f44;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #f7b733;
+    margin: 10px auto 0;
+}
+
+/* Service Cards */
+.service-card {
+    background: linear-gradient(135deg, #0a1f44, #1e3a8a);
+    color: #fff;
+    border-radius: 15px;
+    padding: 30px 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card h4 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Choose Us Cards */
+.choose-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.choose-card h5 {
+    font-size: 1.2rem;
+    color: #0a1f44;
+}
+
+.choose-card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.choose-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Contact Form */
+form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    transition: box-shadow 0.3s;
+}
+
+form:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+form input,
+form textarea {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #f7b733;
+    box-shadow: 0 0 8px rgba(247, 183, 51, 0.5);
+}
+
+/* Footer */
+footer {
+    background: #0a1f44;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-text p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-text h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-text p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}

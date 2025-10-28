@@ -1,0 +1,56 @@
+real_estate_crm/
+│
+├── config/
+│   ├── db.php               # Database connection file (MySQLi)
+│   └── constants.php        # Site URLs, global variables, etc.
+│
+├── assets/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── uploads/             # Property images, user profile pics, etc.
+│
+├── includes/
+│   ├── header.php           # Common header (navbar, CSS links, etc.)
+│   ├── footer.php           # Common footer (scripts, closing tags)
+│   ├── sidebar_admin.php    # Admin sidebar
+│   ├── sidebar_staff.php    # Staff sidebar
+│   └── functions.php        # Reusable functions
+│
+├── modules/
+│   ├── admin/
+│   │   ├── dashboard.php
+│   │   ├── manage_staff.php
+│   │   ├── manage_clients.php
+│   │   ├── manage_properties.php
+│   │   ├── view_bookings.php
+│   │   └── reports.php
+│   │
+│   ├── staff/
+│   │   ├── dashboard.php
+│   │   ├── manage_clients.php
+│   │   ├── property_list.php
+│   │   ├── add_booking.php
+│   │   └── view_commissions.php
+│   │
+│   ├── client/
+│   │   ├── dashboard.php
+│   │   ├── view_properties.php
+│   │   ├── my_bookings.php
+│   │   └── profile.php
+│
+├── auth/
+│   ├── login.php
+│   ├── register.php
+│   ├── logout.php
+│   └── forgot_password.php
+│
+├── api/
+│   ├── upload_image.php
+│   ├── fetch_properties.php
+│   └── ajax_handler.php
+│
+├── index.php                # Main landing page / login redirect
+├── dashboard.php            # Redirects user based on role
+├── .htaccess                # Clean URLs (optional)
+└── README.md                # Project info
